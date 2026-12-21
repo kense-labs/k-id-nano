@@ -1,6 +1,6 @@
 package {
     name = "id_nano"
-    version = "0.2.2"
+    version = "0.3.0"
     license = "MIT"
     edition = "2026"
     description = "K0185 K 短随机标识 (基础库 / 标识与随机)"

@@ -11,4 +11,9 @@ fn main() {
         if want { let index = i - (i / alphabets[j].len) * alphabets[j].len; ok = out.len == 2 && out[1] == alphabets[j][index] && out[0] == 33; }
         law(k, want, rc == 0, ok); k += 1;
     } }
+    var sd = str("");
+    var fixed: u8[21] = [0; 21];
+    for i in 21 { fixed[i] = i as u8; }
+    let ok_sd = id_nano::sample_default(fixed[..], sd) == 0;
+    law(1024, true, ok_sd, sd.len == 21 && id_nano::is_valid_id(sd, id_nano::url_alphabet, 21) && id_nano::bitmask(64) == 63);
 }

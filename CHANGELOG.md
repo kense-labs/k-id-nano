@@ -2,6 +2,14 @@
 
 All notable changes to `k-id-nano` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `hex_alphabet`, `bitmask`, `is_valid_id`, `sample_default`, and `default_id` public APIs.
+
+### Changed
+- Optimized `sample` to use a stack buffer for lengths up to 64 bytes instead of heap allocation.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
