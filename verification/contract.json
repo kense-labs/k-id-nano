@@ -1,1 +1,15 @@
-{"scope":"支持 2–94 个互异可打印 ASCII 字符、长度 1–65536。random_id 使用 K 系统随机字节并调用同一拒绝采样器，sample 接受确定性输入。给定字节不足或参数无效不追加。未估计熵源质量、碰撞概率或多字节字母表。","domain":"四种字母表分别遍历全部 256 个字节，按独立预列接收范围核对拒绝边界、映射值和失败保留。端到端另测短输入、重复字符、无效长度、系统随机输出范围和重放。","mutant":["byte >= ceiling","byte > ceiling"]}
+{
+  "scope": "支持 2–94 个互异可打印 ASCII 字符、长度 1–65536。random_id 使用 K 系统随机字节并调用同一拒绝采样器，sample 接受确定性输入。给定字节不足或参数无效不追加。未估计熵源质量、碰撞概率或多字节字母表。",
+  "domain": "四种字母表分别遍历全部 256 个字节，按独立预列接收范围核对拒绝边界、映射值和失败保留。端到端另测短输入、重复字符、无效长度、系统随机输出范围和重放。",
+  "mutant": [
+    "            if bv >= ceiling { continue; }",
+    "            if bv > ceiling { continue; }"
+  ],
+  "verifiedBounds": {
+    "full": 1025,
+    "prefix": 1024,
+    "previousFull": 1024,
+    "previousSource": "64e48ba99b36d2b37374a014ebea15ddbaf9ca81",
+    "preservedRowsSha256": "8ac553b611f070e9e266c96f7635fadf71d9c12a3ea21e428ddf9a72439127ab"
+  }
+}
